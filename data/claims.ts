@@ -31,7 +31,7 @@ export const claims = {
     source: "Client confirmed 2026-10-13; supersedes current site's 50–120 W",
   },
   "product.application": {
-    text: "Fan coil units, 1 to 2 TR",
+    text: "Fan coil units, 1 to 4 TR",
     status: "approved",
     source: "PRD §9; confirm supported configurations",
   },
@@ -146,7 +146,7 @@ export const claims = {
       "Drafted from PRD §9 status; field trials from Client answers 2026-11-05. Re-word once trials start",
   },
   "product.faq.fit": {
-    text: "It is designed for fan coil units in the 1 to 2 TR range. Share your unit's configuration and we will confirm fit.",
+    text: "It is designed for fan coil units in the 1 to 4 TR range. Share your unit's configuration and we will confirm fit.",
     status: "approved",
     source: "Drafted; depends on product.application",
   },
@@ -493,9 +493,9 @@ export const claims = {
     source: "Current site; 'technical support' label dropped",
   },
   "contact.address": {
-    text: "No. 10, Lakshmi Nagar, Guduvanchery 603202, Tamil Nadu, India",
+    text: "Chennai, Tamil Nadu",
     status: "approved",
-    source: "Current site",
+    source: "Owner request, 29 Nov 2026: city and state only",
   },
 
   // ------------------------------------------------------------ Parts
