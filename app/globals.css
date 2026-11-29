@@ -4,8 +4,9 @@
 /* Process board: tablet and up, tall enough to pin, motion allowed. Same
    query as BOARD_QUERY in ProcessStage. */
 @custom-variant board {
-  @media (min-width: 48rem) and (min-height: 36rem) and
-    (prefers-reduced-motion: no-preference) {
+  @media (min-width: 48rem) and (min-height: 36rem) and (
+      prefers-reduced-motion: no-preference
+    ) {
     @slot;
   }
 }
