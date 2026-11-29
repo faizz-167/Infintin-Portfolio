@@ -154,9 +154,7 @@ export default async function ProductPage({
         </div>
       </div>
       <div>
-        <Button href={product.cta.href} arrow>
-          {product.cta.label}
-        </Button>
+        <Button href={product.cta.href}>{product.cta.label}</Button>
       </div>
     </div>
   );
@@ -372,7 +370,7 @@ export default async function ProductPage({
             href={product.cta.href}
             className="inline-flex min-h-target items-center justify-center bg-paper px-4 py-2 type-annotation text-graphite transition-colors duration-(--duration-quick) hover:bg-graphite hover:text-paper"
           >
-            {product.cta.label} →
+            {product.cta.label}
           </RouteLink>
         </section>
       </SectionSweep>

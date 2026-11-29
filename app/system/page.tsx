@@ -73,10 +73,8 @@ function Primitives() {
         <Button>Primary</Button>
         <Button variant="secondary">Secondary</Button>
         <Button variant="text">Text</Button>
-        <Button size="lg" arrow>
-          Start an enquiry
-        </Button>
-        <Button href="/system" variant="secondary" arrow>
+        <Button size="lg">Start an enquiry</Button>
+        <Button href="/system" variant="secondary">
           As a link
         </Button>
         <Button disabled>Disabled</Button>

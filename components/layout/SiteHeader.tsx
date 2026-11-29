@@ -86,9 +86,7 @@ export function SiteHeader() {
               </li>
             ))}
           </ul>
-          <Button href={primaryAction.href} arrow>
-            {primaryAction.label}
-          </Button>
+          <Button href={primaryAction.href}>{primaryAction.label}</Button>
         </nav>
 
         <MenuOverlay className="lg:hidden" />
