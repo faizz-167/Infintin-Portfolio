@@ -33,7 +33,7 @@ export const claims = {
   "product.application": {
     text: "Fan coil units, 1 to 4 TR",
     status: "approved",
-    source: "PRD §9; confirm supported configurations",
+    source: "Owner request, 29 Nov 2026 (was 1 to 2 TR, PRD §9)",
   },
   "product.energy-saving": {
     text: "Up to 60% energy saving",
@@ -148,7 +148,7 @@ export const claims = {
   "product.faq.fit": {
     text: "It is designed for fan coil units in the 1 to 4 TR range. Share your unit's configuration and we will confirm fit.",
     status: "approved",
-    source: "Drafted; depends on product.application",
+    source: "Owner request, 29 Nov 2026; follows product.application",
   },
   "product.faq.customisation": {
     text: "Motor and controller are designed in-house, so shaft, mounting and control interface can be discussed for your application.",

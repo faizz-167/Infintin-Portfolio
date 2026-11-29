@@ -22,7 +22,7 @@ Source of truth: `prd.md`. PRD wins over the original brief **and over the curre
 | `product.name` | FCU Double Shaft Motor | pending | Confirm naming/capitalisation |
 | `product.status` | Prototype — under laboratory testing | approved | Re-confirm at launch |
 | `product.power-range` | 50 W to 250 W | approved | Client confirmed 2026-10-13; supersedes current site's 50–120 W |
-| `product.application` | Fan coil units, 1 to 2 TR | pending | Confirm configurations |
+| `product.application` | Fan coil units, 1 to 4 TR | pending | Confirm configurations |
 | `product.energy-saving` | Up to 60% | withheld | Needs baseline, method, evidence |
 | `product.payback` | 2 to 3 years | withheld | Clarify metric + assumptions |
 | `product.noise` | Low-noise operation | pending | Qualitative only |
@@ -45,7 +45,7 @@ Source of truth: `prd.md`. PRD wins over the original brief **and over the curre
 | `product.vfd-compat` | Interoperability with VFDs | pending | From current site |
 | `product.iot` | IoT telemetry capability | pending | From current site |
 | `market.*` | HVAC energy share, induction-motor losses, rare-earth export controls, efficiency regulation | pending | Each needs a cited public source |
-| `contact.email` / `contact.phone` / `contact.address` | admin@infintin.in · +91-9790395731 · Guduvanchery, Tamil Nadu | pending | Confirm as public enquiry channels |
+| `contact.email` / `contact.phone` / `contact.address` | admin@infintin.in · +91-9790395731 · Chennai, Tamil Nadu | pending | Confirm as public enquiry channels |
 | `parts.*` | Part names derived from CAD nodes (blower wheel, windings, etc.) | pending | Engineering confirms naming; no material claims |
 
 ## 3. Open questions for the client
