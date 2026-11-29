@@ -206,7 +206,7 @@ export function ProcessStage({ showOwners }: { showOwners: boolean }) {
       env="sheet"
       pin="desktop"
       scrub
-      end="+=350%"
+      end="+=175%"
       build={build}
       className={`flex flex-col gap-6 overflow-x-clip py-scene lg:motion-safe:h-svh lg:motion-safe:min-h-[36rem] lg:motion-safe:justify-center lg:motion-safe:gap-4 lg:motion-safe:py-0`}
     >

@@ -248,7 +248,7 @@ export function HeroStage({
       sheet="Motor"
       pin
       scrub
-      end="+=100%"
+      end="+=50%"
       build={build}
       className="relative h-svh min-h-[36rem] overflow-hidden"
     >

@@ -133,7 +133,7 @@ export function PortfolioStage({
       sheet="Portfolio"
       pin="desktop"
       scrub
-      end="+=250%"
+      end="+=125%"
       build={build}
     >
       {/* Lab ground: painted around the view by the view itself, so the

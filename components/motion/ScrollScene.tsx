@@ -136,7 +136,7 @@ export function ScrollScene({
           const tl = gsap.timeline({
             scrollTrigger: {
               trigger: element,
-              start: pinned ? "top top" : "top 75%",
+              start: pinned ? "top top" : "top 90%",
               end,
               pin: pinned,
               scrub,
