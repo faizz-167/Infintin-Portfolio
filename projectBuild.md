@@ -60,6 +60,9 @@ rotate, take apart and inspect, not a stock photo.
   screen. Why: the client found moving through the page slow (29 Nov 2026).
 - **City only for the address.** "Chennai, Tamil Nadu", with small icons
   for email, phone, location and LinkedIn instead of arrows (29 Nov 2026).
+- **Tablets see the process board.** From 768 px wide the development
+  process is the same tilted board as on a laptop; phones, including
+  sideways ones, keep the simple list because the board needs height (29 Nov 2026).
 
 ## Stack
 
