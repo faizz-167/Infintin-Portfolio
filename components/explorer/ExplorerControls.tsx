@@ -5,9 +5,7 @@ import { useSceneStore } from "@/lib/store";
 import { initialExplorerState, type RenderMode } from "./explorer-machine";
 
 const MODES: readonly { mode: RenderMode; label: string; shortcut?: string }[] =
-  [
-    { mode: "shaded", label: "Shaded" },
-  ];
+  [{ mode: "shaded", label: "Shaded" }];
 
 /**
  * Buttons for every explorer state, so all of it is reachable without the

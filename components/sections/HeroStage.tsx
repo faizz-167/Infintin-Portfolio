@@ -342,7 +342,6 @@ export function HeroStage({
             </div>
           </div>
         </div>
-
       </div>
 
       {/* The Sheet side of the cut. Hit-testable on purpose: the header
