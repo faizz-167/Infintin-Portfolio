@@ -40,9 +40,7 @@ export function HomeFaq({ product = defaultProduct }: { product?: Product }) {
             covered here, ask our engineers.
           </p>
           <div>
-            <TextLink href={primaryAction.href} arrow>
-              {primaryAction.label}
-            </TextLink>
+            <TextLink href={primaryAction.href}>{primaryAction.label}</TextLink>
           </div>
         </div>
       </div>

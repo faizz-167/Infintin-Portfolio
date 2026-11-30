@@ -22,7 +22,7 @@ export function Hero() {
       }
       actions={
         <>
-          <Button href={primaryAction.href} size="lg" arrow>
+          <Button href={primaryAction.href} size="lg">
             {primaryAction.label}
           </Button>
           <Button href={product.href} variant="secondary" size="lg">

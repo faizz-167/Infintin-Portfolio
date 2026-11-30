@@ -170,13 +170,17 @@ export function SplitHeadline({
                 }
                 return gsap.from(self.lines, {
                   yPercent: 110,
-                  duration: duration.scene,
+                  duration: duration.base,
                   ease: "settle",
-                  stagger: 0.1,
+                  stagger: 0.05,
                   onComplete: () => {
                     if (lockRef.current === undefined) settle();
                   },
-                  scrollTrigger: { trigger: el, start: "top 85%", once: true },
+                  scrollTrigger: {
+                    trigger: el,
+                    start: "top bottom",
+                    once: true,
+                  },
                 });
               },
             });

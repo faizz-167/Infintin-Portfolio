@@ -1,6 +1,16 @@
 @import "tailwindcss";
 @import "lenis/dist/lenis.css";
 
+/* Process board: tablet and up, tall enough to pin, motion allowed. Same
+   query as BOARD_QUERY in ProcessStage. */
+@custom-variant board {
+  @media (min-width: 48rem) and (min-height: 36rem) and (
+      prefers-reduced-motion: no-preference
+    ) {
+    @slot;
+  }
+}
+
 /*
  * Design tokens. Raw colour values live only here. Motion, breakpoint and
  * z-index values mirror `design/tokens.ts`, which is the source of truth.

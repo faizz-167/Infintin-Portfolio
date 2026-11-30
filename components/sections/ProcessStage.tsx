@@ -14,7 +14,7 @@ const LIGHT = 0.3;
 const HOLD = 0.8;
 
 /**
- * Desktop: scroll draws the trace run by run while the board travels right
+ * Board: scroll draws the trace run by run while the board travels right
  * to left. The head follows the solid runs and parks under the current tile;
  * dashed runs to upcoming stages draw without it, so the copper stops where
  * the work stops.
@@ -162,6 +162,10 @@ function buildBoard(tl: gsap.core.Timeline, root: HTMLElement) {
   };
 }
 
+// Tablets get the board too. The height floor keeps landscape phones, too
+// short to pin, on the list. Mirrored by the `board` variant in globals.css.
+const BOARD_QUERY = "(min-width: 48rem) and (min-height: 36rem)";
+
 const build: SceneBuild = (tl, { conditions, root }) => {
   if (conditions.reduce) return;
   if (conditions.desktop) return buildBoard(tl, root);
@@ -192,8 +196,8 @@ const build: SceneBuild = (tl, { conditions, root }) => {
  * current stage is copper with its label, upcoming stages are dashed.
  * Ownership appears only once the internal/external split is approved.
  *
- * Desktop with motion allowed (ScrollScene's desktop branch, the
- * `lg:motion-safe:` classes) shows the stages as a tilted board of tiles
+ * Tablet and up with motion allowed (`BOARD_QUERY`, the `board:`
+ * classes) shows the stages as a tilted board of tiles
  * joined by one trace; phones and reduced motion read the same stages as a
  * list top to bottom. Only one of the two is ever displayed, so a screen
  * reader hears the stages once.
@@ -205,13 +209,14 @@ export function ProcessStage({ showOwners }: { showOwners: boolean }) {
       sheet="Process"
       env="sheet"
       pin="desktop"
+      desktopQuery={BOARD_QUERY}
       scrub
-      end="+=350%"
+      end="+=175%"
       build={build}
-      className={`flex flex-col gap-6 overflow-x-clip py-scene lg:motion-safe:h-svh lg:motion-safe:min-h-[36rem] lg:motion-safe:justify-center lg:motion-safe:gap-4 lg:motion-safe:py-0`}
+      className={`flex flex-col gap-6 overflow-x-clip py-scene board:h-svh board:min-h-[36rem] board:justify-center board:gap-4 board:py-0`}
     >
-      <div className="flex flex-col gap-3 px-margin lg:flex-row lg:items-end lg:justify-between">
-        <SplitHeadline className="type-display-l lg:w-1/2">
+      <div className="flex flex-col gap-3 px-margin md:flex-row md:items-end md:justify-between">
+        <SplitHeadline className="type-display-l md:w-1/2">
           Our motor development process
         </SplitHeadline>
         <ul
@@ -237,11 +242,11 @@ export function ProcessStage({ showOwners }: { showOwners: boolean }) {
       </div>
 
       {/* Without scripting nothing pins, so the board scrolls on its own. */}
-      <div className="hidden overflow-clip pb-4 lg:motion-safe:block [@media(scripting:none)]:overflow-x-auto">
+      <div className="hidden overflow-clip pb-4 board:block [@media(scripting:none)]:overflow-x-auto">
         <ProcessBoard showOwners={showOwners} />
       </div>
 
-      <ol className="process-track flex flex-col px-margin lg:motion-safe:hidden">
+      <ol className="process-track flex flex-col px-margin board:hidden">
         {processStages.map((stage, index) => {
           const current = stage.state === "current";
           const done = stage.state === "complete";

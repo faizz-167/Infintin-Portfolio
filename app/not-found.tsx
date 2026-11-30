@@ -21,9 +21,7 @@ export default function NotFound() {
         </p>
       </div>
       <div className="flex flex-wrap gap-2">
-        <Button href="/" arrow>
-          Go to the home page
-        </Button>
+        <Button href="/">Go to the home page</Button>
         <Button href="/products/fcu-double-shaft" variant="secondary">
           See the product
         </Button>

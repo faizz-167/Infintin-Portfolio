@@ -13,8 +13,6 @@ type Size = "md" | "lg";
 type CommonProps = {
   variant?: Variant;
   size?: Size;
-  /** Trailing arrow that travels along the shaft axis on hover. */
-  arrow?: boolean;
   className?: string;
   children: ReactNode;
 };
@@ -63,13 +61,7 @@ const underlineClasses =
  * or cancelled by dragging off.
  */
 export function Button(props: ButtonProps) {
-  const {
-    variant = "primary",
-    size = "md",
-    arrow = false,
-    className,
-    children,
-  } = props;
+  const { variant = "primary", size = "md", className, children } = props;
   const { reduced, transition } = useMotionPreference();
   const disabled = props.href === undefined && props.disabled === true;
 
@@ -90,14 +82,6 @@ export function Button(props: ButtonProps) {
         <span aria-hidden="true" className={underlineClasses} />
       )}
       <span className="relative">{children}</span>
-      {arrow && (
-        <span
-          aria-hidden="true"
-          className="relative transition-transform duration-(--duration-quick) ease-settle group-hover:translate-x-[0.25em] motion-reduce:transform-none"
-        >
-          →
-        </span>
-      )}
     </>
   );
 

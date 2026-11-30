@@ -55,6 +55,14 @@ rotate, take apart and inspect, not a stock photo.
   profiles in three columns beside it and the registration numbers (DPIIT,
   Udyam) in a strip below. Why: the earlier ruled grid gave every cell the
   same weight; one big brand element gives the eye somewhere to land.
+- **Quick to scroll through.** The three held scenes (opening, portfolio,
+  process) hold half as long, and text appears as soon as it enters the
+  screen. Why: the client found moving through the page slow (29 Nov 2026).
+- **City only for the address.** "Chennai, Tamil Nadu", with small icons
+  for email, phone, location and LinkedIn instead of arrows (29 Nov 2026).
+- **Tablets see the process board.** From 768 px wide the development
+  process is the same tilted board as on a laptop; phones, including
+  sideways ones, keep the simple list because the board needs height (29 Nov 2026).
 
 ## Stack
 

@@ -46,7 +46,7 @@ export function Inquiry() {
         href={primaryAction.href}
         className="inline-flex min-h-target shrink-0 items-center justify-center bg-paper px-4 py-2 type-annotation text-graphite transition-colors duration-(--duration-quick) hover:bg-graphite hover:text-paper"
       >
-        {primaryAction.label} →
+        {primaryAction.label}
       </RouteLink>
     </ScrollScene>
   );

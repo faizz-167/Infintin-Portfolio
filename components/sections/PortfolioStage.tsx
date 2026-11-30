@@ -133,7 +133,7 @@ export function PortfolioStage({
       sheet="Portfolio"
       pin="desktop"
       scrub
-      end="+=250%"
+      end="+=125%"
       build={build}
     >
       {/* Lab ground: painted around the view by the view itself, so the
@@ -226,9 +226,7 @@ export function PortfolioStage({
             <p className="type-body max-w-[36rem] text-ink-muted">{overview}</p>
           )}
           <div>
-            <Button href={href} arrow>
-              Open the product sheet
-            </Button>
+            <Button href={href}>Open the product sheet</Button>
           </div>
         </div>
       </div>

@@ -36,6 +36,8 @@ type ScrollSceneProps = {
    * (a horizontal travel, a scrubbed explode) but read top to bottom on phones.
    */
   pin?: boolean | "desktop";
+  /** Media query for the desktop branch; defaults to the `lg` width. */
+  desktopQuery?: string;
   /** Tie the timeline to scroll position; otherwise it plays on entry. */
   scrub?: boolean;
   /** ScrollTrigger `end`; the scroll distance a pinned scene holds for. */
@@ -46,11 +48,14 @@ type ScrollSceneProps = {
   children: ReactNode;
 };
 
-const media = {
-  desktop: `(min-width: ${breakpoint.lg}px) and (prefers-reduced-motion: no-preference)`,
-  touch: `(max-width: ${breakpoint.lg - 0.02}px) and (prefers-reduced-motion: no-preference)`,
+const LARGE = `(min-width: ${breakpoint.lg}px)`;
+
+/** `touch` is the exact complement of `desktop`, so one of the two always runs. */
+const mediaFor = (desktop: string) => ({
+  desktop: `${desktop} and (prefers-reduced-motion: no-preference)`,
+  touch: `(not (${desktop})) and (prefers-reduced-motion: no-preference)`,
   reduce: "(prefers-reduced-motion: reduce)",
-};
+});
 
 /**
  * One scene of the page: a section that registers as a sheet and owns one
@@ -69,6 +74,7 @@ export function ScrollScene({
   pin = false,
   scrub = false,
   end = "bottom top",
+  desktopQuery = LARGE,
   build,
   className,
   children,
@@ -114,7 +120,7 @@ export function ScrollScene({
 
       const mm = gsap.matchMedia();
       mm.add(
-        media,
+        mediaFor(desktopQuery),
         (context) => {
           const conditions: SceneConditions = {
             desktop: context.conditions?.desktop === true,
@@ -136,7 +142,7 @@ export function ScrollScene({
           const tl = gsap.timeline({
             scrollTrigger: {
               trigger: element,
-              start: pinned ? "top top" : "top 75%",
+              start: pinned ? "top top" : "top 90%",
               end,
               pin: pinned,
               scrub,
@@ -148,7 +154,7 @@ export function ScrollScene({
         element,
       );
     },
-    { scope: root, dependencies: [id, sheet, pin, scrub, end] },
+    { scope: root, dependencies: [id, sheet, pin, scrub, end, desktopQuery] },
   );
 
   return (

@@ -126,7 +126,7 @@ export default function MenuPanel({ open, onClose, onClosed }: Props) {
                 }}
                 className="mt-5"
               >
-                <Button href={primaryAction.href} size="lg" arrow>
+                <Button href={primaryAction.href} size="lg">
                   {primaryAction.label}
                 </Button>
               </m.div>

@@ -31,16 +31,47 @@ export function shownChannels(
   );
 }
 
-/** One channel's value: a link for email and phone once approved. */
+// Drawn here rather than adding an icon package for three shapes.
+const ICON_PATHS: Record<ContactChannel["kind"], string> = {
+  email: "M3 5h18v14H3zM3 6l9 7 9-7",
+  phone:
+    "M5 3h4l2 5-2.500 1.500a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z",
+  address:
+    "M12 21s-7-6.200-7-11.500a7 7 0 0 1 14 0C19 14.800 12 21 12 21zM12 12a2.500 2.500 0 1 0 0-5 2.500 2.500 0 0 0 0 5z",
+};
+
+/**
+ * One channel's value behind its icon: a link for email and phone once
+ * approved. The icon is decorative; the value itself says what it is.
+ */
 export function ChannelValue({ channel }: { channel: ContactChannel }) {
   const approved = getClaim(channel.value).status === "approved";
   const href = approved ? channelHref(channel) : null;
-  return href ? (
-    <TextLink href={href} external={false} arrow>
-      <ClaimText id={channel.value} />
-    </TextLink>
-  ) : (
-    <ClaimText id={channel.value} />
+  const value = <ClaimText id={channel.value} />;
+  return (
+    <span className="flex items-start gap-1">
+      {/* One line tall, so the icon centres on the first line of a wrap. */}
+      <svg
+        aria-hidden="true"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="1.5"
+        strokeLinejoin="round"
+        className="h-[1lh] w-[1em] shrink-0"
+      >
+        <path d={ICON_PATHS[channel.kind]} />
+      </svg>
+      <span className="min-w-0 wrap-anywhere">
+        {href ? (
+          <TextLink href={href} external={false}>
+            {value}
+          </TextLink>
+        ) : (
+          value
+        )}
+      </span>
+    </span>
   );
 }
 
