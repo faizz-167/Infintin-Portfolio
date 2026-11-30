@@ -38,6 +38,7 @@
 | 21 | Recognition redesign | [phase-21-recognition-redesign.md](phase-21-recognition-redesign.md) | 20 | IN_PROGRESS | — (awaiting review) |
 | 22 | Contact page and footer redesign | [phase-22-contact-and-footer.md](phase-22-contact-and-footer.md) | 21 | IN_PROGRESS | — (awaiting review) |
 | 23 | Footer with the brand mark | [phase-23-footer-mark.md](phase-23-footer-mark.md) | 22 | IN_PROGRESS | — (awaiting review) |
+| 24 | Capability drawings | [phase-24-capability-drawings.md](phase-24-capability-drawings.md) | 19 | IN_PROGRESS | — (awaiting review) |
 
 Phases 13–17 are client requests inserted before 11. Most of their open checks are real-browser or real-device passes that fold naturally into Phase 11.
 
@@ -195,3 +196,4 @@ See `spec/content-guardrails.md` §3. Highest priority before Phase 03 content e
 - 2026-11-29 — Client: footer and contact channels get icons (no arrows), LinkedIn is icon only, address is city and state only, application is 1 to 4 TR. For speed: pinned scroll holds halved (hero, portfolio, process), headlines and reveals start earlier. Typecheck, tests, build, claims:check pass; scroll feel not checked in a browser.
 - 2026-11-29 — Client: trailing → arrows removed from every button and link (the `arrow` prop is gone); the ↗ new-tab mark on external links stays.
 - 2026-11-29 — Client: tablets show the laptop Process board (`board:` variant, 48rem wide and 36rem tall). Checked headless at 820, 844×390, 390 and 1440 px.
+- 2026-11-30 — Phase 24 (client: "redesign this section more attractive"): each Capabilities cell gets a hairline pictogram of its discipline (ink only, no numbers or text), drawn in by DrawPath as the cell enters; name at lede size under it; copper top line wipes in on hover. Manufacturing shows a hand-off between two parties, not a factory. Grid and span rule unchanged. Checked on the production build: 1440 (drawings draw on scroll), 820 via `/#engineering` (all drawn, 2 columns, last row full), 390 with reduced motion (drawn from the start); no overflow. Build, typecheck, tests (19) and claims:check pass. Lint fails on 7 issues in files this phase did not touch (TechnicalMaterials, page imports, format). Hover line not checked with a real mouse; grid without the manufacturing claim not rendered (span logic unchanged).
