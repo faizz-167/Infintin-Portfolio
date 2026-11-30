@@ -37,7 +37,8 @@ and a clear reading order, without changing the grid.
 ## Out of scope
 
 - New copy or claims; the comparison cards and the approach figure.
-- No new package.
+- No new package. Drawn with GSAP, already on the page, so the home
+  page stays inside the 230 KB JS budget.
 
 ## Acceptance check
 

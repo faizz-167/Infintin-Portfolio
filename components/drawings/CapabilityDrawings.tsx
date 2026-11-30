@@ -4,7 +4,7 @@ import type { capabilities } from "@/data/capabilities";
 type CapabilityId = (typeof capabilities)[number]["id"];
 
 // Schematic only: no numbers, labels or text, and no count or curve that
-// could read as a real design value (IP guardrail). Marked for DrawPath:
+// could read as a real design value (IP guardrail). Marked for DrawIn:
 // outlines are "line", small marks are "tick".
 const line = {
   "data-draw": "line",

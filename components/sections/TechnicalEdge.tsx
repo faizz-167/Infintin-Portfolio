@@ -1,6 +1,6 @@
 import type { CSSProperties } from "react";
 import { CapabilityDrawing } from "@/components/drawings/CapabilityDrawings";
-import { DrawPath } from "@/components/motion/DrawPath";
+import { DrawIn } from "@/components/motion/DrawIn";
 import { Reveal } from "@/components/motion/Reveal";
 import { ScrollScene } from "@/components/motion/ScrollScene";
 import { SplitHeadline } from "@/components/motion/SplitHeadline";
@@ -187,11 +187,11 @@ function CapabilityCells({ listed }: { listed: readonly Listed[] }) {
             aria-hidden="true"
             className="wipe-x absolute inset-x-0 -top-px h-[length:var(--rule-object)] bg-accent group-hover:wipe-on"
           />
-          {/* One DrawPath per cell, so stacked cells on phones draw as
+          {/* One DrawIn per cell, so stacked cells on phones draw as
               each one comes into view rather than all at once. */}
-          <DrawPath start="top 85%" className="mb-4 lg:mb-5">
+          <DrawIn className="mb-4 lg:mb-5">
             <CapabilityDrawing id={capability.id} />
-          </DrawPath>
+          </DrawIn>
           <h4 className="type-lede text-ink">{capability.name}</h4>
           <p className="type-body text-ink-muted">
             {typeof capability.value === "string" ? (
