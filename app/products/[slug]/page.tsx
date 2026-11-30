@@ -9,12 +9,12 @@ import { ProductExplorerScene } from "@/components/sections/ProductExplorerScene
 import { Button } from "@/components/ui/Button";
 import { ClaimText, claimString } from "@/components/ui/ClaimText";
 import { Photo } from "@/components/ui/Photo";
+import { RouteLink } from "@/components/ui/RouteLink";
 import {
   type Provenance,
   SpecTable,
   type SpecRow as SpecTableRow,
 } from "@/components/ui/SpecTable";
-import { RouteLink } from "@/components/ui/RouteLink";
 import { StatusTag } from "@/components/ui/StatusTag";
 import { TextLink } from "@/components/ui/TextLink";
 import { getClaim } from "@/data/claims";

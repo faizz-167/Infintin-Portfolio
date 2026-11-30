@@ -113,8 +113,10 @@ const web3forms: EnquiryTransport = {
   },
 };
 
-export const enquiryTransport: EnquiryTransport =
-  process.env.NEXT_PUBLIC_WEB3FORMS_KEY ? web3forms : notConnected;
+export const enquiryTransport: EnquiryTransport = process.env
+  .NEXT_PUBLIC_WEB3FORMS_KEY
+  ? web3forms
+  : notConnected;
 
 // ---------------------------------------------------------------- Rules
 

@@ -63,6 +63,10 @@ rotate, take apart and inspect, not a stock photo.
 - **Tablets see the process board.** From 768 px wide the development
   process is the same tilted board as on a laptop; phones, including
   sideways ones, keep the simple list because the board needs height (29 Nov 2026).
+- **Capabilities get small drawings.** Each skill has a simple line drawing
+  that draws itself as you scroll to it, like a sketch on the sheet. No
+  numbers in them, so they promise nothing technical; manufacturing shows a
+  hand-off to partners because we do not own a factory (30 Nov 2026).
 
 ## Stack
 

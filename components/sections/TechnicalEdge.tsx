@@ -1,4 +1,6 @@
 import type { CSSProperties } from "react";
+import { CapabilityDrawing } from "@/components/drawings/CapabilityDrawings";
+import { DrawIn } from "@/components/motion/DrawIn";
 import { Reveal } from "@/components/motion/Reveal";
 import { ScrollScene } from "@/components/motion/ScrollScene";
 import { SplitHeadline } from "@/components/motion/SplitHeadline";
@@ -146,7 +148,7 @@ type Listed = (typeof capabilities)[number];
 
 /**
  * Capabilities as framed cells, edge to edge: the heading is the first cell,
- * each capability a cell with its name as the corner label. The outer frame
+ * each capability a cell: its drawing, then its name and sentence. The outer frame
  * is drawn by the cells' own right and bottom edges plus the grid's top and
  * left, so shared edges stay one hairline.
  */
@@ -177,9 +179,20 @@ function CapabilityCells({ listed }: { listed: readonly Listed[] }) {
       {listed.map((capability) => (
         <div
           key={capability.id}
-          className="flex min-h-[14rem] flex-col justify-between gap-4 border-rule border-r border-b p-3 lg:p-4"
+          className="group relative flex flex-col gap-1 border-rule border-r border-b p-3 lg:p-4"
         >
-          <h4 className="type-annotation text-ink">{capability.name}</h4>
+          {/* State, not decoration: the copper line marks the cell under
+              the pointer, drawn over the shared top hairline. */}
+          <span
+            aria-hidden="true"
+            className="wipe-x absolute inset-x-0 -top-px h-[length:var(--rule-object)] bg-accent group-hover:wipe-on"
+          />
+          {/* One DrawIn per cell, so stacked cells on phones draw as
+              each one comes into view rather than all at once. */}
+          <DrawIn className="mb-4 lg:mb-5">
+            <CapabilityDrawing id={capability.id} />
+          </DrawIn>
+          <h4 className="type-lede text-ink">{capability.name}</h4>
           <p className="type-body text-ink-muted">
             {typeof capability.value === "string" ? (
               capability.value

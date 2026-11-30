@@ -14,8 +14,6 @@ import {
   createMaterial,
   createSectionStencil,
   createXrayGhost,
-  drawingEdges,
-  drawingEdgesMuted,
   type EnvironmentId,
   xrayHighlight,
 } from "@/design/three-presets";
@@ -116,6 +114,6 @@ export function useTechnicalMaterials(
         return { surface: cache.preset(part.material, highlight), edges: null };
       },
     }),
-    [cache, env],
+    [cache],
   );
 }

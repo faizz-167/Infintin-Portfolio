@@ -16,8 +16,8 @@ import {
 } from "@/components/sections/ProjectSpotlight";
 import { TechnicalEdge } from "@/components/sections/TechnicalEdge";
 import { claimString } from "@/components/ui/ClaimText";
-import { products } from "@/data/products";
 import { company } from "@/data/company";
+import { products } from "@/data/products";
 import type { EnvironmentId } from "@/design/three-presets";
 import { faqJsonLd, organizationJsonLd, siteOpenGraph } from "@/lib/seo";
 
