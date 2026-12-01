@@ -7,7 +7,7 @@ export const capabilities = [
     id: "motor-design",
     name: "Motor design",
     value:
-      "Electromagnetic, structural and thermal design for the duty of a specific HVAC application.",
+      "Design calculation, AI based design optimization and material selection for specific HVAC application.",
   },
   {
     id: "motor-control",
