@@ -24,7 +24,8 @@ our own materials.
   tech; the company name is in the strip).
 - **Links:** two columns beside the mark, each with a small label: Pages
   (Product, Engineering, Talk to engineering) and Contact (email, phone,
-  address, LinkedIn). LinkedIn sits under Contact (owner, 1 Dec 2026).
+  address, LinkedIn). LinkedIn sits under Contact, and footer links have no
+  underline until hovered (owner, 1 Dec 2026).
 - **Closing strip:** under a hairline, the copyright on the left and the
   registrations (DPIIT recognition and Udyam numbers) on the right.
 - **Vision line:** the approved vision line sits under the mark, in the

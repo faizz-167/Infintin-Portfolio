@@ -7,6 +7,8 @@ type TextLinkProps = {
   external?: boolean;
   /** `false` drops the visible new-tab arrow, where an icon already says it. */
   arrow?: boolean;
+  /** `false` drops the resting rule; the copper one still shows on hover. */
+  underline?: boolean;
   className?: string;
   children: ReactNode;
 };
@@ -19,6 +21,7 @@ export function TextLink({
   href,
   external,
   arrow = true,
+  underline = true,
   className,
   children,
 }: TextLinkProps) {
@@ -27,10 +30,12 @@ export function TextLink({
     <>
       <span className="relative inline-block pb-[0.2em] transition-[translate] duration-(--duration-instant) ease-settle group-active:translate-y-px group-active:ease-machine motion-reduce:transition-none motion-reduce:group-active:translate-none">
         {children}
-        <span
-          aria-hidden="true"
-          className="absolute inset-x-0 bottom-0 h-px bg-current opacity-40"
-        />
+        {underline && (
+          <span
+            aria-hidden="true"
+            className="absolute inset-x-0 bottom-0 h-px bg-current opacity-40"
+          />
+        )}
         <span
           aria-hidden="true"
           className="wipe-x absolute inset-x-0 bottom-0 h-px bg-accent group-hover:wipe-on"
