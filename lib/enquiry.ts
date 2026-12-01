@@ -57,28 +57,6 @@ const web3forms: EnquiryTransport = {
     const typeLabel =
       enquiryTypes.find((t) => t.id === data.type)?.label ?? data.type;
 
-    // Readable plain-text body so the inbox entry needs no decoding.
-    const lines: [string, string][] = [
-      ["Name", data.name],
-      ["Work email", data.email],
-      ["Company", data.company],
-      ["Role", data.role],
-      ["Phone", data.phone],
-      ["Enquiry type", typeLabel],
-      ["Application", data.application],
-      ["Power range", data.power],
-      ["Quantity", data.quantity],
-      ["City / state", data.location],
-      ["Timeline", data.timeline],
-    ];
-    const body = [
-      ...lines
-        .filter(([, v]) => v.trim() !== "")
-        .map(([label, v]) => `${label}: ${v.trim()}`),
-      "",
-      data.requirement.trim(),
-    ].join("\n");
-
     try {
       const res = await fetch("https://api.web3forms.com/submit", {
         method: "POST",
@@ -91,7 +69,7 @@ const web3forms: EnquiryTransport = {
           subject: `Enquiry from ${data.company.trim() || data.name.trim()}`,
           from_name: data.name,
           email: data.email,
-          message: body,
+          message: composeEnquiry(data),
           // Extra fields visible in the Web3Forms dashboard.
           company: data.company,
           role: data.role,

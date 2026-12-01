@@ -1,6 +1,6 @@
-// JS-side design tokens. This file is the source of truth for motion,
-// breakpoints and z-index; `app/globals.css` mirrors the values CSS needs and
-// must be kept in step with it.
+// JS-side design tokens. This file is the source of truth for motion and
+// breakpoints; `app/globals.css` mirrors the values CSS needs and must be kept
+// in step with it.
 
 /** Cubic-bézier control points: [x1, y1, x2, y2]. */
 type Bezier = readonly [number, number, number, number];
@@ -33,11 +33,6 @@ export const duration = {
   scene: 0.9,
   assembly: 1.6,
 } as const;
-
-/** CSS `cubic-bezier()` string for a curve. */
-export function cssEase(curve: Bezier): string {
-  return `cubic-bezier(${curve.join(", ")})`;
-}
 
 /**
  * Springs for UI state, defined with Apple's two designer parameters:
@@ -112,15 +107,4 @@ export const breakpoint = {
   lg: 1024,
   xl: 1440,
   "2xl": 1920,
-} as const;
-
-/** Stacking order, lowest first; mirrored as `--z-*` in CSS. */
-export const zIndex = {
-  canvas: 0,
-  content: 10,
-  annotations: 20,
-  header: 30,
-  menu: 40,
-  toast: 50,
-  preloader: 60,
 } as const;

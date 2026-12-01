@@ -13,7 +13,6 @@ To add (versions pinned at install time, Phase 01):
 | `three`, `@types/three` | Renderer | — |
 | `@react-three/fiber` (v9, React 19) | React renderer for three | 3D scene graph |
 | `@react-three/drei` | `useGLTF` (+ meshopt), `View`, `Environment`/`Lightformer`, `ContactShadows`, `Edges`, `Html`, `PerformanceMonitor`, `AdaptiveDpr`, `Bvh` | 3D helpers |
-| `@react-three/postprocessing` | N8AO + SMAA on high tier only | Post |
 | `maath` | Critically damped easing for camera and parts | 3D physicality |
 | `zustand` | Small shared store (scroll progress, explorer state, quality tier) | Cross-boundary state |
 | `gsap`, `@gsap/react` | ScrollTrigger, SplitText, timelines, `matchMedia` | Scroll choreography, headline reveals |

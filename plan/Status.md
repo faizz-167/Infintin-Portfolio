@@ -1,8 +1,8 @@
 # Infintin Redesign — Status
 
-**Last updated:** 2026-11-25
+**Last updated:** 2026-12-01
 **Current phase:** 11 in progress (built; blocked on the JS budget / first-load LCP decision, client copy, and device, screen-reader and browser passes). Phases 13–17 (client requests, run before 11) are built and committed; 13–16 still have open checks, as do 05 and 06.
-**Overall:** 10 / 17 active phases completed (Phase 12 deferred)
+**Overall:** 11 / 23 active phases completed (Phase 12 deferred)
 
 ## Rules
 
@@ -39,6 +39,7 @@
 | 22 | Contact page and footer redesign | [phase-22-contact-and-footer.md](phase-22-contact-and-footer.md) | 21 | IN_PROGRESS | — (awaiting review) |
 | 23 | Footer with the brand mark | [phase-23-footer-mark.md](phase-23-footer-mark.md) | 22 | IN_PROGRESS | — (awaiting review) |
 | 24 | Capability drawings | [phase-24-capability-drawings.md](phase-24-capability-drawings.md) | 19 | IN_PROGRESS | — (awaiting review) |
+| 25 | Production cleanup | [phase-25-production-cleanup.md](phase-25-production-cleanup.md) | 24 | COMPLETED | — |
 
 Phases 13–17 are client requests inserted before 11. Most of their open checks are real-browser or real-device passes that fold naturally into Phase 11.
 
@@ -125,6 +126,7 @@ None for Phases 00–11. Several claims and content items are pending client app
 | 2026-11-05 | Share card is a static JPEG in `public/og/` spread through `siteOpenGraph` (`ImageResponse` can't decode WebP; a page's own `openGraph` drops an inherited `opengraph-image` file). | Phase 11 |
 | 2026-11-05 | No Product JSON-LD while the motor is a prototype with no offer; Organization only. | Phase 11 |
 | 2026-11-05 | Contact shadow is our own `StageShadow` (drei `ContactShadows` leaks its render targets). | Phase 11 |
+| 2026-12-01 | `infintin.in` is the launch domain; page copy stays in components; unused `@react-three/postprocessing` removed. | Client |
 | 2026-10-14 | Menu uses springs (§7.2) rather than `ease-settle` tweens; headline width machining ends at the style's own width, not a fixed 112. | Phase 07 |
 
 ## Open questions (client)

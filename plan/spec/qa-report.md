@@ -13,6 +13,7 @@ Production build (`next build` + `next start`), Next 16.4.3, Chrome via DevTools
 | 11.6 Repeated spec placeholder | **Client-blocked.** Proposal: an em dash in each withheld row and one note under the table: "Contact engineering for current technical details." |
 | 11.6 Project headline in Title Case | **Client-blocked.** Proposal: "Development of an indigenous motor for fan coil unit application". Note the claim's own source flags "indigenous" as needing approval (`company.indigenous` is withheld). |
 | 11.4 npm audit | **Closed, not fixed.** All 4 moderate findings are glob/minimatch under `@gltf-transform/cli` (dev-only, not shipped; `npm audit --omit=dev`: 0). The offered fix downgrades the CLI to 3.5.1 (breaking). No script references the CLI; removing it would clear the findings (needs your OK). |
+| 11.4 npm audit, 1 Dec 2026 | **Open.** Now also 1 critical: `cross-spawn` (Windows command injection), reached through `drei` → `cross-env`; the site never runs it. `npm audit fix` is offered and needs your OK. |
 
 ## Found and fixed during QA
 
@@ -68,7 +69,7 @@ Mobile emulation: 390 × 844 @3×, 4× CPU, Slow 4G, cold cache.
 - Share card `public/og/fcu-double-shaft.jpg` (1200 × 630, hero lab poster cropped). JPEG because `ImageResponse` rendered the WebP poster blank and several share targets reject WebP. Re-make command in `lib/seo.ts`.
 - `sitemap.xml`: `/`, `/products/fcu-double-shaft`, `/contact`. `robots.txt`: allow all, disallow `/system/`, sitemap link. `/system/*` 404 in production.
 - JSON-LD Organization on the home page (approved claims only; `<` escaped). No Product markup: a prototype with no offer would be flagged and would overstate availability.
-- All URLs resolve against `https://infintin.in`, still a placeholder until the launch domain is confirmed.
+- All URLs resolve against `https://infintin.in`, the launch domain (confirmed 1 Dec 2026).
 - Unknown product slug: 404 with `noindex`; its title arrives in the streamed payload (partial prerender), not the initial HTML.
 
 ## 11.6 Content

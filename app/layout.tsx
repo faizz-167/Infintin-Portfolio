@@ -40,7 +40,7 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
-      lang="en-IN"
+      lang={company.locale}
       className={`${archivo.variable} ${sourceSerif.variable} antialiased`}
       // The preload decision script may add an attribute before hydration.
       suppressHydrationWarning

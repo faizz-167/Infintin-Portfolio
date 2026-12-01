@@ -6,6 +6,7 @@ import { ScrollScene } from "@/components/motion/ScrollScene";
 import { SplitHeadline } from "@/components/motion/SplitHeadline";
 import { ClaimText, claimString } from "@/components/ui/ClaimText";
 import { capabilities } from "@/data/capabilities";
+import { company } from "@/data/company";
 import { approach, comparison } from "@/data/engineering";
 import { ApproachFigure } from "./ApproachFigure";
 
@@ -68,7 +69,7 @@ export function TechnicalEdge() {
               rows={rows.map((r) => ({ topic: r.topic, text: r.typical }))}
             />
             <ComparisonCard
-              title="Infintin approach"
+              title={`${company.shortName} approach`}
               tone="infintin"
               rows={rows.map((r) => ({ topic: r.topic, text: r.infintin }))}
             />

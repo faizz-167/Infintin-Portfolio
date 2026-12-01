@@ -39,8 +39,8 @@ rotate, take apart and inspect, not a stock photo.
 - **Big originals stay out of git.** Phone photos (35 MB) live in
   `assets-src/photos/` locally; `scripts/photos.sh` makes small web copies
   and strips location data from them.
-- **Contact form without a backend yet.** The form never pretends to have
-  sent; delivery is a later phase.
+- **Contact form without our own backend.** The form never pretends to have
+  sent; it uses a form-delivery service once its key is set.
 - **Short form, optional extras tucked away.** Only the five fields needed
   to reply are required and shown; phone, role and technical details sit in
   a closed, visibly separate panel with an example in every field. Why: the
@@ -67,6 +67,9 @@ rotate, take apart and inspect, not a stock photo.
   that draws itself as you scroll to it, like a sketch on the sheet. No
   numbers in them, so they promise nothing technical; manufacturing shows a
   hand-off to partners because we do not own a factory (30 Nov 2026).
+- **One home for repeated values.** Brand name, locale, main links and colours
+  are written once and reused; page copy stays beside the layout it belongs to.
+  The live domain is infintin.in (1 Dec 2026).
 
 ## Stack
 
@@ -76,6 +79,9 @@ rotate, take apart and inspect, not a stock photo.
 - Motion: GSAP + ScrollTrigger (scroll scenes), Lenis (smooth scroll),
   Framer Motion (small UI states), anime.js (line drawings).
 - Biome for lint/format; Node's test runner for unit tests.
+
+The contact form sends through Web3Forms when `NEXT_PUBLIC_WEB3FORMS_KEY` is
+set (see `.env.example`); without it the form says it cannot send.
 
 ## How work happens
 

@@ -20,19 +20,7 @@ import {
   type ToneMapping,
 } from "three";
 import type { MaterialPresetId } from "@/data/types";
-
-// ------------------------------------------------------------------ Colour
-
-// Mirrors the palette in app/globals.css (`--color-*`); keep in step. Three
-// treats hex input as sRGB and converts it to linear itself.
-const palette = {
-  paper: "#fafafa",
-  graphite: "#14151a",
-  leadLit: "#a2a9b6",
-  copper: "#9c4522",
-  copperLit: "#d9774a",
-  lead: "#5c5c5c",
-} as const;
+import { palette } from "./palette";
 
 // ---------------------------------------------------------------- Materials
 
@@ -136,19 +124,6 @@ normal = normalize(normal + vStackAxis * uLaminationDepth * stackFade * sin(6.28
 
 export type EnvironmentId = "sheet" | "lab";
 
-/**
- * Drawing mode: flat ground-coloured surfaces with ink edges, so the model
- * reads like the 2D sheets. Edges are drawn by drei `<Edges>` with these
- * settings; polygon offset keeps them from z-fighting with the surface.
- */
-export const drawingEdges = {
-  sheet: { color: palette.graphite, threshold: 20 },
-  lab: { color: palette.paper, threshold: 20 },
-} as const satisfies Record<
-  EnvironmentId,
-  { color: string; threshold: number }
->;
-
 export function createDrawingSurface(env: EnvironmentId): MeshBasicMaterial {
   return new MeshBasicMaterial({
     name: "drawingSurface",
@@ -158,12 +133,6 @@ export function createDrawingSurface(env: EnvironmentId): MeshBasicMaterial {
     polygonOffsetUnits: 1,
   });
 }
-
-/** Ink for drawing-mode edges of parts that aren't the isolated one. */
-export const drawingEdgesMuted = {
-  sheet: palette.leadLit,
-  lab: palette.lead,
-} as const satisfies Record<EnvironmentId, string>;
 
 /** Copper marks the isolated part in X-ray mode (edges and ghost). */
 export const xrayHighlight = {
@@ -379,16 +348,6 @@ export type ShotId =
   | "profile"
   | "explode"
   | "section";
-
-/**
- * The CAD export's own camera (orthographic, dropped from the GLB): a
- * three-quarter view from +X/+Z, slightly above. Reference only; `hero` and
- * `elevation` start from it.
- */
-export const cadCamera = {
-  position: [1.148, 0.23, 0.678],
-  quaternion: [-0.0644, 0.4959, 0.0709, 0.8631],
-} as const;
 
 // The home Portfolio elevation: side-on from +X (the front wheel, +Z, on the
 // left), a few degrees above the shaft. Distances assume the view's box has
