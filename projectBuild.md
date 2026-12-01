@@ -52,7 +52,7 @@ rotate, take apart and inspect, not a stock photo.
   in soft light grey on a dark graphite panel, on the light page (no outline,
   since the logo is a picture, not a drawing) and the vision line under
   it, with pages, contact and
-  profiles in three columns beside it and the registration numbers (DPIIT,
+  LinkedIn under contact, in two columns beside it and the registration numbers (DPIIT,
   Udyam) in a strip below. Why: the earlier ruled grid gave every cell the
   same weight; one big brand element gives the eye somewhere to land.
 - **Quick to scroll through.** The three held scenes (opening, portfolio,

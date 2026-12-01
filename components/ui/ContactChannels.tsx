@@ -44,7 +44,13 @@ const ICON_PATHS: Record<ContactChannel["kind"], string> = {
  * One channel's value behind its icon: a link for email and phone once
  * approved. The icon is decorative; the value itself says what it is.
  */
-export function ChannelValue({ channel }: { channel: ContactChannel }) {
+export function ChannelValue({
+  channel,
+  underline,
+}: {
+  channel: ContactChannel;
+  underline?: boolean;
+}) {
   const approved = getClaim(channel.value).status === "approved";
   const href = approved ? channelHref(channel) : null;
   const value = <ClaimText id={channel.value} />;
@@ -64,7 +70,7 @@ export function ChannelValue({ channel }: { channel: ContactChannel }) {
       </svg>
       <span className="min-w-0 wrap-anywhere">
         {href ? (
-          <TextLink href={href} external={false}>
+          <TextLink href={href} external={false} underline={underline}>
             {value}
           </TextLink>
         ) : (
