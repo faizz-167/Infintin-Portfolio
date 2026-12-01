@@ -127,6 +127,7 @@ None for Phases 00–11. Several claims and content items are pending client app
 | 2026-11-05 | No Product JSON-LD while the motor is a prototype with no offer; Organization only. | Phase 11 |
 | 2026-11-05 | Contact shadow is our own `StageShadow` (drei `ContactShadows` leaks its render targets). | Phase 11 |
 | 2026-12-01 | `infintin.in` is the launch domain; page copy stays in components; unused `@react-three/postprocessing` removed. | Client |
+| 2026-12-01 | Unused `@gltf-transform/cli` removed and `npm audit fix` applied; `npm audit` reports 0. | Client |
 | 2026-10-14 | Menu uses springs (§7.2) rather than `ease-settle` tweens; headline width machining ends at the style's own width, not a fixed 112. | Phase 07 |
 
 ## Open questions (client)

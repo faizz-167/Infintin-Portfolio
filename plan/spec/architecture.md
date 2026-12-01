@@ -19,7 +19,7 @@ To add (versions pinned at install time, Phase 01):
 | `lenis` | Smooth scroll | Scroll input |
 | `motion` (Framer Motion, `motion/react`) | UI state transitions, layout animations, gestures | Component-level UI motion |
 | `animejs` (v4) | SVG line drawing (`createDrawable`), stagger on blueprint/process diagrams | 2D technical drawings |
-| `@gltf-transform/cli`, `@gltf-transform/functions`, `meshoptimizer` (dev) | Model optimisation script | Asset pipeline |
+| `@gltf-transform/core`, `@gltf-transform/extensions`, `@gltf-transform/functions`, `meshoptimizer` (dev) | Model optimisation script | Asset pipeline |
 | `gltfjsx` (dev) | Generates the typed R3F component (`<FcuDoubleShaftModel />`) from the optimised GLB | Model codegen |
 
 ### Library ownership rule

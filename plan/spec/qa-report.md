@@ -12,8 +12,7 @@ Production build (`next build` + `next start`), Next 16.4.3, Chrome via DevTools
 | 11.6 "Talk to engineering" ×3 on the Inquiry screen | **Client-blocked.** Proposal: the Inquiry secondary button becomes "Ask about OEM integration" (it already opens the form with OEM integration chosen). Header CTA and footer headline stay. |
 | 11.6 Repeated spec placeholder | **Client-blocked.** Proposal: an em dash in each withheld row and one note under the table: "Contact engineering for current technical details." |
 | 11.6 Project headline in Title Case | **Client-blocked.** Proposal: "Development of an indigenous motor for fan coil unit application". Note the claim's own source flags "indigenous" as needing approval (`company.indigenous` is withheld). |
-| 11.4 npm audit | **Closed, not fixed.** All 4 moderate findings are glob/minimatch under `@gltf-transform/cli` (dev-only, not shipped; `npm audit --omit=dev`: 0). The offered fix downgrades the CLI to 3.5.1 (breaking). No script references the CLI; removing it would clear the findings (needs your OK). |
-| 11.4 npm audit, 1 Dec 2026 | **Open.** Now also 1 critical: `cross-spawn` (Windows command injection), reached through `drei` → `cross-env`; the site never runs it. `npm audit fix` is offered and needs your OK. |
+| 11.4 npm audit | **Fixed, 1 Dec 2026.** The unused `@gltf-transform/cli` (source of the 4 moderate findings) is removed and `npm audit fix` cleared the critical `cross-spawn` one. `npm audit`: 0. |
 
 ## Found and fixed during QA
 
