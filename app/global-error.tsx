@@ -1,5 +1,8 @@
 "use client";
 
+import { company } from "@/data/company";
+import { palette } from "@/design/palette";
+
 /**
  * A failure in the root layout itself. Renders its own document without the
  * site's stylesheet or fonts, so it stays plain: inline styles in the sheet
@@ -8,7 +11,7 @@
  */
 export default function GlobalError({ retry }: { retry: () => void }) {
   return (
-    <html lang="en-IN">
+    <html lang={company.locale}>
       <body
         style={{
           margin: 0,
@@ -18,12 +21,12 @@ export default function GlobalError({ retry }: { retry: () => void }) {
           justifyContent: "center",
           gap: "1.5rem",
           padding: "0 clamp(1rem, 4vw, 4rem)",
-          background: "#fafafa",
-          color: "#14151a",
+          background: palette.paper,
+          color: palette.graphite,
           fontFamily: "system-ui, sans-serif",
         }}
       >
-        <title>Something went wrong · Infintin</title>
+        <title>{`Something went wrong · ${company.shortName}`}</title>
         <h1 style={{ margin: 0, fontSize: "2.5rem", fontWeight: 600 }}>
           This page didn't load
         </h1>

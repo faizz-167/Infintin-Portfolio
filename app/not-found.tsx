@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { ScrollScene } from "@/components/motion/ScrollScene";
 import { Button } from "@/components/ui/Button";
+import { navigation } from "@/data/navigation";
 
 export const metadata: Metadata = { title: "Page not found" };
 
@@ -22,7 +23,7 @@ export default function NotFound() {
       </div>
       <div className="flex flex-wrap gap-2">
         <Button href="/">Go to the home page</Button>
-        <Button href="/products/fcu-double-shaft" variant="secondary">
+        <Button href={navigation[0].href} variant="secondary">
           See the product
         </Button>
       </div>

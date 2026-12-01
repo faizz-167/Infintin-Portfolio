@@ -13,14 +13,13 @@ To add (versions pinned at install time, Phase 01):
 | `three`, `@types/three` | Renderer | — |
 | `@react-three/fiber` (v9, React 19) | React renderer for three | 3D scene graph |
 | `@react-three/drei` | `useGLTF` (+ meshopt), `View`, `Environment`/`Lightformer`, `ContactShadows`, `Edges`, `Html`, `PerformanceMonitor`, `AdaptiveDpr`, `Bvh` | 3D helpers |
-| `@react-three/postprocessing` | N8AO + SMAA on high tier only | Post |
 | `maath` | Critically damped easing for camera and parts | 3D physicality |
 | `zustand` | Small shared store (scroll progress, explorer state, quality tier) | Cross-boundary state |
 | `gsap`, `@gsap/react` | ScrollTrigger, SplitText, timelines, `matchMedia` | Scroll choreography, headline reveals |
 | `lenis` | Smooth scroll | Scroll input |
 | `motion` (Framer Motion, `motion/react`) | UI state transitions, layout animations, gestures | Component-level UI motion |
 | `animejs` (v4) | SVG line drawing (`createDrawable`), stagger on blueprint/process diagrams | 2D technical drawings |
-| `@gltf-transform/cli`, `@gltf-transform/functions`, `meshoptimizer` (dev) | Model optimisation script | Asset pipeline |
+| `@gltf-transform/core`, `@gltf-transform/extensions`, `@gltf-transform/functions`, `meshoptimizer` (dev) | Model optimisation script | Asset pipeline |
 | `gltfjsx` (dev) | Generates the typed R3F component (`<FcuDoubleShaftModel />`) from the optimised GLB | Model codegen |
 
 ### Library ownership rule

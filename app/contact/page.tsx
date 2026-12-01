@@ -8,6 +8,7 @@ import {
 } from "@/components/sections/EnquiryForm";
 import { claimString } from "@/components/ui/ClaimText";
 import { ContactChannels } from "@/components/ui/ContactChannels";
+import { company } from "@/data/company";
 import { siteOpenGraph } from "@/lib/seo";
 
 export const ensureStatic = "navigation";
@@ -18,8 +19,7 @@ const NEXT_STEPS = [
   "Where it makes sense, we plan an evaluation with you.",
 ] as const;
 
-const DESCRIPTION =
-  "Talk to Infintin's engineers about a fan coil unit programme, an OEM integration or a pilot.";
+const DESCRIPTION = `Talk to ${company.shortName}'s engineers about a fan coil unit programme, an OEM integration or a pilot.`;
 
 export const metadata: Metadata = {
   title: "Contact",

@@ -12,8 +12,9 @@
 }
 
 /*
- * Design tokens. Raw colour values live only here. Motion, breakpoint and
- * z-index values mirror `design/tokens.ts`, which is the source of truth.
+ * Design tokens. Raw colour values live here, mirrored for JS in
+ * `design/palette.ts`. Motion and breakpoint values mirror `design/tokens.ts`,
+ * which is the source of truth.
  *
  * Tailwind's default palette, type sizes, spacing multiplier, radii and
  * breakpoints are cleared so the tokens below are the only way to style.

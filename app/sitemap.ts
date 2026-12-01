@@ -1,4 +1,5 @@
 import type { MetadataRoute } from "next";
+import { primaryAction } from "@/data/navigation";
 import { products } from "@/data/products";
 import { siteUrl } from "@/lib/seo";
 
@@ -8,7 +9,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const paths = [
     "/",
     ...products.map((product) => `/products/${product.slug}`),
-    "/contact",
+    primaryAction.href,
   ];
   return paths.map((path) => ({ url: new URL(path, siteUrl).href }));
 }

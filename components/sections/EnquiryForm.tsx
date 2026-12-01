@@ -14,6 +14,7 @@ import { Disclosure } from "@/components/ui/Disclosure";
 import { Field } from "@/components/ui/Field";
 import { Select } from "@/components/ui/Select";
 import { TextLink } from "@/components/ui/TextLink";
+import { company } from "@/data/company";
 import { type EnquiryTypeId, enquiryTypes } from "@/data/contact";
 import {
   composeEnquiry,
@@ -390,7 +391,7 @@ export function EnquiryForm({
         requiredMessage={CONSENT_MESSAGE}
         error={errors.consent}
       >
-        Infintin may contact me about this enquiry
+        {company.shortName} may contact me about this enquiry
       </Checkbox>
 
       <div className="flex flex-wrap items-center gap-2">

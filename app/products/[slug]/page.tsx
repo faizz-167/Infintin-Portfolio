@@ -18,6 +18,7 @@ import {
 import { StatusTag } from "@/components/ui/StatusTag";
 import { TextLink } from "@/components/ui/TextLink";
 import { getClaim } from "@/data/claims";
+import { primaryAction } from "@/data/navigation";
 import { getProduct, PRODUCT_NAME_FALLBACK, products } from "@/data/products";
 import type { ClaimId, ClaimQualifier, Product, SpecRow } from "@/data/types";
 import { faqJsonLd, siteOpenGraph } from "@/lib/seo";
@@ -323,7 +324,7 @@ export default async function ProductPage({
                 </p>
                 {!shown(product.controller) && (
                   <p className="type-annotation">
-                    <TextLink href="/contact?type=product">
+                    <TextLink href={`${primaryAction.href}?type=product`}>
                       Contact engineering
                     </TextLink>
                   </p>

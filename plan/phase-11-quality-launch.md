@@ -16,7 +16,7 @@ Make the experience production-ready: excellent on desktop and mobile, accessibl
 | 11.2 | Reduced-motion and poster-tier full walkthrough | COMPLETED |
 | 11.3 | Responsive QA: 360, 390, 768, 1024, 1440, 1920; iOS Safari, Android Chrome, Firefox, Safari | IN_PROGRESS (widths done in Chrome; devices and other browsers owed) |
 | 11.4 | Performance: bundle split, model preload strategy, GPU profiling, Lighthouse | BLOCKED (JS budget and first-load LCP fail; decision needed) |
-| 11.5 | SEO: metadata, canonical, sitemap, robots, OG images, JSON-LD (Organization, Product only if accurate) | COMPLETED (domain still a placeholder) |
+| 11.5 | SEO: metadata, canonical, sitemap, robots, OG images, JSON-LD (Organization, Product only if accurate) | COMPLETED |
 | 11.6 | Content QA against claims register and PRD §13 acceptance criteria | BLOCKED (client) |
 | 11.7 | Legacy URL redirects (if old EV pages are retired) | IN_PROGRESS (Search Console owed) |
 | 11.8 | Error, 404 and offline-asset states | COMPLETED |

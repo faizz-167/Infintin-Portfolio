@@ -10,8 +10,6 @@ interface TierSpec {
   /** Real-time directional shadow on top of the baked contact shadow. */
   directionalShadow: boolean;
   contactShadow: boolean;
-  /** N8AO + SMAA. */
-  postprocessing: boolean;
   sectionHatch: boolean;
   /** Ink edges in shaded mode (drawing mode always has them). */
   shadedEdges: boolean;
@@ -25,7 +23,6 @@ export const qualityTiers = {
     maxDpr: 2,
     directionalShadow: true,
     contactShadow: true,
-    postprocessing: true,
     sectionHatch: true,
     shadedEdges: true,
   },
@@ -34,7 +31,6 @@ export const qualityTiers = {
     maxDpr: 1.5,
     directionalShadow: false,
     contactShadow: true,
-    postprocessing: false,
     sectionHatch: false,
     shadedEdges: true,
   },
@@ -43,7 +39,6 @@ export const qualityTiers = {
     maxDpr: 1,
     directionalShadow: false,
     contactShadow: true,
-    postprocessing: false,
     sectionHatch: false,
     shadedEdges: false,
   },
@@ -52,7 +47,6 @@ export const qualityTiers = {
     maxDpr: 1,
     directionalShadow: false,
     contactShadow: false,
-    postprocessing: false,
     sectionHatch: false,
     shadedEdges: false,
   },

@@ -2,11 +2,7 @@ import { claimString } from "@/components/ui/ClaimText";
 import { company } from "@/data/company";
 import { socials } from "@/data/contact";
 
-/**
- * Placeholder: the current site's domain, until the launch domain is
- * confirmed. Canonicals, the sitemap, robots and share cards all resolve
- * against it.
- */
+/** Launch domain. Canonicals, sitemap, robots and share cards resolve against it. */
 export const siteUrl = new URL("https://infintin.in");
 
 /**
@@ -24,7 +20,7 @@ export const siteUrl = new URL("https://infintin.in");
  */
 export const siteOpenGraph = {
   siteName: company.shortName,
-  locale: "en_IN",
+  locale: company.locale.replace("-", "_"),
   type: "website" as const,
   images: [
     {
