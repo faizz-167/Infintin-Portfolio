@@ -5,6 +5,8 @@ type TextLinkProps = {
   href: string;
   /** Opens in a new tab with an indicator; inferred for absolute http(s) URLs. */
   external?: boolean;
+  /** `false` drops the visible new-tab arrow, where an icon already says it. */
+  arrow?: boolean;
   className?: string;
   children: ReactNode;
 };
@@ -16,6 +18,7 @@ type TextLinkProps = {
 export function TextLink({
   href,
   external,
+  arrow = true,
   className,
   children,
 }: TextLinkProps) {
@@ -35,9 +38,11 @@ export function TextLink({
       </span>
       {isExternal && (
         <>
-          <span aria-hidden="true" className="ml-[0.2em] inline-block">
-            ↗
-          </span>
+          {arrow && (
+            <span aria-hidden="true" className="ml-[0.2em] inline-block">
+              ↗
+            </span>
+          )}
           <span className="sr-only"> (opens in a new tab)</span>
         </>
       )}

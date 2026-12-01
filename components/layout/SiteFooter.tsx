@@ -13,7 +13,7 @@ const LIST = "flex flex-col gap-1 type-body";
 
 /**
  * Closes every page: a dark panel on the light page, holding the brand
- * glyph large in paper white, beside three calm link columns, then a strip with the
+ * glyph large in paper white, beside two calm link columns, then a strip with the
  * copyright and registrations. The glyph is the footer's one big element,
  * with the approved vision line under it; nothing else competes: no call
  * to action (the header carries it), no product status. The page around it stays paper
@@ -48,7 +48,7 @@ export function SiteFooter() {
               )}
             </div>
 
-            <div className="grid grid-cols-2 gap-x-gutter gap-y-4 md:grid-cols-3 lg:col-span-7">
+            <div className="grid gap-x-gutter gap-y-4 md:grid-cols-2 lg:col-span-7">
               <nav
                 aria-labelledby="footer-pages"
                 className="flex flex-col gap-2"
@@ -65,10 +65,10 @@ export function SiteFooter() {
                 </ul>
               </nav>
 
-              {channels.length > 0 && (
+              {(channels.length > 0 || socials.length > 0) && (
                 <section
                   aria-labelledby="footer-contact"
-                  className="col-span-2 flex flex-col gap-2 md:col-span-1"
+                  className="flex flex-col gap-2"
                 >
                   <h2 id="footer-contact" className={LABEL}>
                     Contact
@@ -79,41 +79,21 @@ export function SiteFooter() {
                         <ChannelValue channel={channel} />
                       </li>
                     ))}
-                  </ul>
-                </section>
-              )}
-
-              {socials.length > 0 && (
-                <section
-                  aria-labelledby="footer-profiles"
-                  className="row-start-1 col-start-2 flex flex-col gap-2 md:row-start-auto md:col-start-auto"
-                >
-                  <h2 id="footer-profiles" className={LABEL}>
-                    Profiles
-                  </h2>
-                  <ul className={LIST}>
                     {socials.map((social) => (
-                      <li key={social.href}>
-                        {/* LinkedIn is the only profile; its mark stands in
-                            for the name. A second network needs its own. */}
-                        <a
-                          href={social.href}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className="-m-1 inline-block p-1 hover:text-accent"
+                      <li key={social.href} className="flex items-start gap-1">
+                        {/* LinkedIn is the only profile, so its mark is the
+                            row's icon. A second network needs its own. */}
+                        <svg
+                          aria-hidden="true"
+                          viewBox="0 0 24 24"
+                          fill="currentColor"
+                          className="h-[1lh] w-[1em] shrink-0"
                         >
-                          <svg
-                            aria-hidden="true"
-                            viewBox="0 0 24 24"
-                            fill="currentColor"
-                            className="size-[1.5em]"
-                          >
-                            <path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05a3.74 3.74 0 0 1 3.37-1.85c3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z" />
-                          </svg>
-                          <span className="sr-only">
-                            {social.label} (opens in a new tab)
-                          </span>
-                        </a>
+                          <path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05a3.74 3.74 0 0 1 3.37-1.85c3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z" />
+                        </svg>
+                        <TextLink href={social.href} arrow={false}>
+                          {social.label}
+                        </TextLink>
                       </li>
                     ))}
                   </ul>
