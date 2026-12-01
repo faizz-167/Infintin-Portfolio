@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { ClaimText, claimString } from "@/components/ui/ClaimText";
 import { ChannelValue, shownChannels } from "@/components/ui/ContactChannels";
 import { Container } from "@/components/ui/Container";
@@ -32,18 +33,13 @@ export function SiteFooter() {
         <div data-env="lab" className="bg-ground p-3 md:p-5">
           <div className="grid gap-x-gutter gap-y-5 lg:grid-cols-12">
             <div className="flex flex-col gap-4 lg:col-span-5">
-              {/* Paper at a quarter strength: light against the panel, but
-                  soft enough that the links still read first. The
-                  logo is a raster, so a mask gives a flat silhouette; an
-                  outline isn't possible. */}
-              <span
-                aria-hidden="true"
-                className="block aspect-square w-[min(100%,12rem)] bg-paper/25 md:w-[16rem] lg:w-[min(100%,22rem)]"
-                style={{
-                  maskImage: "url(/brand/infintin-glyph.png)",
-                  maskSize: "contain",
-                  maskRepeat: "no-repeat",
-                }}
+              {/* The glyph in its original brand colours, as the client asked. */}
+              <Image
+                src="/brand/infintin-glyph.png"
+                alt=""
+                width={396}
+                height={396}
+                className="block aspect-square w-[min(100%,12rem)] md:w-[16rem] lg:w-[min(100%,22rem)]"
               />
               {vision && (
                 <p className="measure type-lede text-ink-muted">
